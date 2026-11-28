@@ -1,6 +1,6 @@
 ---
-permalink: /
-title: <--!"Markdown"-->
+permalink: /Markdown/
+title: 
 author_profile: true
 redirect_from: 
   - /md/
