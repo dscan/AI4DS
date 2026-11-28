@@ -9,6 +9,8 @@ redirect_from:
 
 {% include toc %}
 
+"guide1.jpeg"
+
 ## 1. Define your research problem
 
 Start by identifying a meaningful problem that can be investigated using data science. Potential research areas include:
