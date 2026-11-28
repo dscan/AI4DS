@@ -23,11 +23,11 @@ repository               : "dscan/dscan.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Your Sidebar Name"
+  name             : "AI for Data Science"
   pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
-  employer         : "Red Brick University"
+  bio              : "Research, Methods & Applications"
+  location         : "Houston, TX"
+  employer         : "University of Houston-Clear Lake"
   uri              : # URL
   email            : "none@example.org" 
 
