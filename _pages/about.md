@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "AI for Data Science"
+<!--title: "AI for Data Science"-->
 author_profile: true
 redirect_from: 
   - /about/
@@ -13,4 +13,4 @@ Through research, open-source tools, datasets, and interdisciplinary collaborati
 
 **Our Vision:** Transforming data into knowledge through intelligent and responsible AI.
 
-#1. Fork [this template](https://github.com/academicpages/academicpages.github.io) by clicking the "Use this template" button in the top right. 
+<!--#1. Fork [this template](https://github.com/academicpages/academicpages.github.io) by clicking the "Use this template" button in the top right. -->
