@@ -22,7 +22,7 @@ repository               : "dscan/dscan.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "ai4ds.jpeg"
   name             : "AI for Data Science"
   pronouns         : # example: "she/her"  
   bio              : "Research, Methods & Applications"
