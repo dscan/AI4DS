@@ -1,6 +1,6 @@
 ---
 permalink: /markdown/
-title: <-!"Markdown"-->
+title: <--!"Markdown"-->
 author_profile: true
 redirect_from: 
   - /md/
@@ -11,13 +11,14 @@ redirect_from:
 
 ## 1. Define your research problem
 
-Start by identifying a meaningful problem that can be investigated using data science.
-Potential research areas include:
-*Artificial Intelligence and Machine Learning.
-*Healthcare and Financial Analytics.
-*Predictive Modeling and Forecasting.
-*Big Data and Data Mining.
-*Environmental and Industrial Analytics.
+Start by identifying a meaningful problem that can be investigated using data science. Potential research areas include:
+
+* Artificial Intelligence and Machine Learning
+* Big Data and Data Mining
+* Predictive Modeling and Forecasting
+* Healthcare and Financial Analytics
+* Environmental and Industrial Analytics
+* 
 **Your goal:** Define a clear research problem, objectives, and research questions.
 
 ## Tips and hints
