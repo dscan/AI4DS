@@ -1,6 +1,6 @@
 ---
 permalink: /markdown/
-title: "Markdown"
+title: <-!"Markdown"-->
 author_profile: true
 redirect_from: 
   - /md/
@@ -9,20 +9,16 @@ redirect_from:
 
 {% include toc %}
 
-## Locations of key files/directories
+## 1. Define your research problem
 
-* Basic config options: _config.yml
-* Top navigation bar config: _data/navigation.yml
-* Single pages: _pages/
-* Collections of pages are .md or .html files in:
-  * _publications/
-  * _portfolio/
-  * _posts/
-  * _teaching/
-  * _talks/
-* Footer: _includes/footer.html
-* Static files (like PDFs): /files/
-* Profile image (can set in _config.yml): images/profile.png
+Start by identifying a meaningful problem that can be investigated using data science.
+Potential research areas include:
+*Artificial Intelligence and Machine Learning.
+*Healthcare and Financial Analytics.
+*Predictive Modeling and Forecasting.
+*Big Data and Data Mining.
+*Environmental and Industrial Analytics.
+**Your goal:** Define a clear research problem, objectives, and research questions.
 
 ## Tips and hints
 
