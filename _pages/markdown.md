@@ -18,7 +18,7 @@ Start by identifying a meaningful problem that can be investigated using data sc
 * Predictive Modeling and Forecasting
 * Healthcare and Financial Analytics
 * Environmental and Industrial Analytics
-* 
+ 
 **Your goal:** Define a clear research problem, objectives, and research questions.
 
 ## Tips and hints
