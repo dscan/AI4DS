@@ -33,22 +33,15 @@ Explore scientific publications to understand existing methodologies, findings, 
 
 **Your goal:** Identify what is already known and what your research can contribute.
 
-## MathJax 
+## 3. Collect and prepare data
 
-Support for MathJax (version 3.* via [jsDelivr](https://www.jsdelivr.com/), [documentation](https://docs.mathjax.org/en/latest/)) is included in the template:
+Identify suitable datasets and prepare them for analysis. Recommended sources:
 
-$$
-\displaylines{
-\nabla \cdot E= \frac{\rho}{\epsilon_0} \\\
-\nabla \cdot B=0 \\\
-\nabla \times E= -\partial_tB \\\
-\nabla \times B  = \mu_0 \left(J + \varepsilon_0 \partial_t E \right)
-}
-$$
+* [Kaggle](https://www.kaggle.com/datasets) 
+* [UCI Repository](https://archive.ics.uci.edu/?utm_source=chatgpt.com)
+* [World Bank Open Data](https://data.worldbank.org/?utm_source=chatgpt.com) 
 
-The default delimiters of `$$...$$` and `\\[...\\]` are supported for displayed mathematics, while `\\(...\\)` should be used for in-line mathematics (ex., \\(a^2 + b^2 = c^2\\))
-
-**Note** that since Academic Pages uses Markdown which cases some interference with MathJax and LaTeX for escaping characters and new lines, although [some workarounds exist](https://math.codidact.com/posts/278763/278772#answer-278772). In some cases, such as when you are including MathJax in a `citation` field for publications, it may be necessary to use `\(...\)` for inline delineation.
+**Your goal:** Clean, explore, transform, and understand your data.
 
 ## Mermaid diagrams
 Academic Pages includes support for [Mermaid diagrams](https://mermaid.js.org/) (version 11.* via [jsDelivr](https://www.jsdelivr.com/)) and in addition to their [tutorials](https://mermaid.js.org/ecosystem/tutorials.html) and [GitHub documentation](https://github.com/mermaid-js/mermaid) the basic syntax is as follows:
