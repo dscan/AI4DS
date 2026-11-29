@@ -14,7 +14,7 @@ title_separator          : "-"
 name                     : "AI for Data Science"
 description              : "Research, Methods & Applications" 
 url                      : "https://dscan.github.io"
-baseurl                  : ""
+baseurl                  : "/AI4DS"
 repository               : "dscan/dscan.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
