@@ -9,7 +9,7 @@ redirect_from:
 
 {% include toc %}
 
-![ds guide](images/guide1.jpeg)
+![ds guide](../images/guide1.jpeg)
 
 ## 1. Define your research problem
 
